@@ -1,6 +1,7 @@
 ---
 title: 從 RSA 2048 到 Ed25519 + YubiKey：GPG 金鑰搬家全紀錄
 date: 2026-12-14 14:00:00
+image: /images/gpg-yubikey-migration.jpg
 tags:
 - GPG
 - GnuPG

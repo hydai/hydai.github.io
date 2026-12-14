@@ -61,6 +61,15 @@ const formattedUpdated = updated
           <TagList tags={tags} />
         </div>
       )}
+      {image && (
+        <img
+          src={image}
+          alt=""
+          class="mt-6 w-full rounded-xl"
+          style="aspect-ratio: auto 1.91 / 1"
+          fetchpriority="high"
+        />
+      )}
     </header>
 
     <!-- Table of Contents -->
